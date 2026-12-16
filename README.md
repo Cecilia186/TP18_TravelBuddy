@@ -66,6 +66,15 @@ TP18_TravelBuddy
 5. Scan QR Code menggunakan aplikasi Expo Go.
 
 ## Dokumentasi Aplikasi
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/62425831-f687-4753-bc70-502e641061f0" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/bdfb405c-e567-4412-8206-70fb085611ac" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/d9c81677-000d-4b55-a10f-1959c9abf98c" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/55aaf6bb-a930-4b87-b667-2fc18d495a96" />
+<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b2eba60d-3457-42ad-86fe-12da993df00a" />
+
+
+
+
 
 ## Pengembang
 
